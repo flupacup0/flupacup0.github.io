@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f6;
+    color: #ad1457;
+    line-height: 1.6;
+}
+
+.contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+}
+
+.portada {
+    background: rgba(255,255,255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(173,20,87,0.2);
+    padding: 40px 20px;
+    border-radius: 24px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 25px 50px -12px rgba(173,20,87,0.2);
+    animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.portada img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #d81b60;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(216,27,96,0.3);
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin-bottom: 5px;
+    color: #880e4f;
+}
+
+p {
+    font-size: 1rem;
+    color: #c2185b;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #f48fb1, transparent);
+    margin-bottom: 25px;
+}
+
+.btn-link {
+    display: block;
+    background-color: #ffffff;
+    color: #880e4f;
+    text-decoration: none;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    border: 1px solid #d81b60;
+}
+
+.btn-link:active {
+    transform: scale(0.95);
+    background-color: #d81b60;
+    color: #ffffff;
+}
+
+@media(max-height: 500px){
+    .contenido{
+        padding: 40px 20px;
+        min-height: auto;
+    }
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: #880e4f;
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contenedor-etiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.etiqueta {
+    background: #ffffff;
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: 1px solid #d81b60;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    color: #880e4f;
+}
+
+.proyectos-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+}
+
+.proyectos-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.tarjeta-proyecto {
+    flex: 0 0 160px;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 10px;
+    scroll-snap-align: start;
+    border: 1px solid #f8bbd0;
+}
+
+.tarjeta-proyecto img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.tarjeta-proyecto p {
+    font-size: 0.85rem;
+    color: #880e4f;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #f48fb1;
+    padding: 15px;
+    border-radius: 10px;
+    color: #880e4f;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.formulario input::placeholder,
+.formulario textarea::placeholder {
+    color: #ec407a;
+}
+
+.btn-enviar {
+    width: 100%;
+    background: #d81b60;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.pie-pagina {
+    background: rgba(252, 228, 236, 0.9);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(173,20,87,0.1);
+}
+
+.pie-pagina p {
+    font-size: 0.8rem;
+    color: #c2185b;
+    margin-bottom: 5px;
+}
+
+.pie-pagina .version {
+    font-size: 0.7rem;
+    color: #880e4f;
+    letter-spacing: 1px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.redes-sociales {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.redes-sociales span {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    background: linear-gradient(90deg, #d81b60, #ec407a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 8px;
+    background-color: rgba(216,27,96,0.05);
+    border: 1px solid rgba(216,27,96,0.1);
+    animation: float 3s ease-in-out infinite;
+}
